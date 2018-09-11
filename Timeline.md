@@ -10,4 +10,4 @@ we are here
 * **21.09.** Second draft slides submitted
 * **27.09.** Final presentation
 * **27.09.** Code submission
-* **27.09.** Paper submission
+* **30.09.** Paper submission
