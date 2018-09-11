@@ -24,3 +24,4 @@
 ## Diskussion
 * Umsetzung implementiert Konzept
 * Relevanz des Themas (Wie simuliert Prototyp bestehende Problematik (siehe Motivation) nach)
+* Positive Entwicklungen herausstellen (Bewusstsein setzt bereits ein)
